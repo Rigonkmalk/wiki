@@ -164,6 +164,11 @@ Vertex paint is not usually one colour. A mix of colours and gradient provides t
 
 <div><figure><img src="../.gitbook/assets/vp_ext.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vp_int.png" alt="" width="467"><figcaption></figcaption></figure></div>
 
+Exterior Doors\
+Doors placed in a portal from 'room' to limbo should have vertex paint on each side to react to interior and exterior lighting. (See the picture below). To give better shading and realistic reaction to light, you can/should paint similar to the example pictures above.
+
+<figure><img src="../.gitbook/assets/vp_doors.png" alt=""><figcaption></figcaption></figure>
+
 See the following tutorial for more information
 
 {% embed url="https://youtu.be/hBH1vZY8rWc?si=xnPgJrK_-1wnUsd1" %}
@@ -178,7 +183,7 @@ To edit it, change the entity selection mode in CodeWalker to **Archetype Extens
 
 <div align="center"><figure><img src="../.gitbook/assets/imagen_2026-09-22_154122972.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-_**Important:**_\
+_**Important:**_\
 You must check that the **DLC Level** is correct for your **game build**, especially for DLCs like `mpheist` or `mpbikers`, which are the most common ones you'll encounter when editing vanilla particles.
 
 <div align="center"><figure><img src="../.gitbook/assets/imagen_2026-09-22_155354029.png" alt="" width="503"><figcaption></figcaption></figure></div>
